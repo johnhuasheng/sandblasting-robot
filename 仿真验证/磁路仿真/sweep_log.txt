@@ -1,0 +1,15 @@
+{"case": "气隙", "gap_mm": 0.5, "force_N": 1273.2264963545717, "B_pole_p95_T": 2.479576146388857, "B_plate_p95_T": 2.1353847812067097, "wheel_iron_magnet_kg": 2.714}
+{"case": "气隙", "gap_mm": 1.0, "force_N": 1105.1503009621842, "B_pole_p95_T": 2.383546420448253, "B_plate_p95_T": 1.907375163716739, "wheel_iron_magnet_kg": 2.714}
+{"case": "气隙", "gap_mm": 1.5, "force_N": 957.1577982973283, "B_pole_p95_T": 2.309020009749272, "B_plate_p95_T": 1.6954462847658334, "wheel_iron_magnet_kg": 2.714}
+{"case": "气隙", "gap_mm": 2.0, "force_N": 829.627307083741, "B_pole_p95_T": 2.2623976675401867, "B_plate_p95_T": 1.528603401308437, "wheel_iron_magnet_kg": 2.714}
+{"case": "气隙", "gap_mm": 3.0, "force_N": 615.6137404950467, "B_pole_p95_T": 2.1648556769061074, "B_plate_p95_T": 1.315155628660615, "wheel_iron_magnet_kg": 2.714}
+{"case": "钢板厚度", "gap_mm": 1.0, "force_N": 1099.7512539899942, "B_pole_p95_T": 2.3828114214057825, "B_plate_p95_T": 1.918630717567561, "wheel_iron_magnet_kg": 2.714}
+{"case": "钢板厚度", "gap_mm": 1.0, "force_N": 1101.976784245756, "B_pole_p95_T": 2.3837717347757668, "B_plate_p95_T": 1.9163312066952722, "wheel_iron_magnet_kg": 2.714}
+{"case": "钢板厚度", "gap_mm": 1.0, "force_N": 1106.117897611213, "B_pole_p95_T": 2.3830288140844895, "B_plate_p95_T": 1.9029484577138098, "wheel_iron_magnet_kg": 2.714}
+{"case": "钢板厚度", "gap_mm": 1.0, "force_N": 1103.7642849207202, "B_pole_p95_T": 2.381670959486395, "B_plate_p95_T": 1.891265180692934, "wheel_iron_magnet_kg": 2.714}
+{"case": "极靴厚度", "gap_mm": 1.0, "force_N": 840.6855089982295, "B_pole_p95_T": 2.356309939975236, "B_plate_p95_T": 1.7639125207970945, "wheel_iron_magnet_kg": 2.368}
+{"case": "极靴厚度", "gap_mm": 1.0, "force_N": 1358.7653431860465, "B_pole_p95_T": 2.406634714625951, "B_plate_p95_T": 2.009641938230337, "wheel_iron_magnet_kg": 3.06}
+{"case": "磁环厚度", "gap_mm": 1.0, "force_N": 962.1761845758812, "B_pole_p95_T": 2.344875440056902, "B_plate_p95_T": 1.8657952892696956, "wheel_iron_magnet_kg": 2.468}
+{"case": "磁环厚度", "gap_mm": 1.0, "force_N": 1218.1884615667634, "B_pole_p95_T": 2.4091980293806388, "B_plate_p95_T": 1.935225595092258, "wheel_iron_magnet_kg": 2.96}
+{"case": "剩磁下限(高温/老化)", "gap_mm": 1.0, "force_N": 1073.3368036366105, "B_pole_p95_T": 2.375501314331014, "B_plate_p95_T": 1.9010729385643899, "wheel_iron_magnet_kg": 2.714}
+exit 0

@@ -1,0 +1,681 @@
+{
+ "parts": [
+  {
+   "body": "bhead",
+   "file": "bhead_00.stl",
+   "rgb": [
+    0.12,
+    0.12,
+    0.13
+   ],
+   "ntri": 1364
+  },
+  {
+   "body": "bhead",
+   "file": "bhead_01.stl",
+   "rgb": [
+    0.45,
+    0.48,
+    0.52
+   ],
+   "ntri": 1380
+  },
+  {
+   "body": "bhead",
+   "file": "bhead_02.stl",
+   "rgb": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "ntri": 4424
+  },
+  {
+   "body": "bhead",
+   "file": "bhead_03.stl",
+   "rgb": [
+    0.9,
+    0.45,
+    0.12
+   ],
+   "ntri": 736
+  },
+  {
+   "body": "bhead",
+   "file": "bhead_04.stl",
+   "rgb": [
+    0.95,
+    0.75,
+    0.1
+   ],
+   "ntri": 1372
+  },
+  {
+   "body": "front",
+   "file": "front_05.stl",
+   "rgb": [
+    0.05,
+    0.35,
+    0.15
+   ],
+   "ntri": 56
+  },
+  {
+   "body": "front",
+   "file": "front_06.stl",
+   "rgb": [
+    0.12,
+    0.12,
+    0.13
+   ],
+   "ntri": 4110
+  },
+  {
+   "body": "front",
+   "file": "front_07.stl",
+   "rgb": [
+    0.16,
+    0.33,
+    0.62
+   ],
+   "ntri": 4932
+  },
+  {
+   "body": "front",
+   "file": "front_08.stl",
+   "rgb": [
+    0.45,
+    0.48,
+    0.52
+   ],
+   "ntri": 4754
+  },
+  {
+   "body": "front",
+   "file": "front_09.stl",
+   "rgb": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "ntri": 32456
+  },
+  {
+   "body": "front",
+   "file": "front_10.stl",
+   "rgb": [
+    0.78,
+    0.8,
+    0.83
+   ],
+   "ntri": 16076
+  },
+  {
+   "body": "front",
+   "file": "front_11.stl",
+   "rgb": [
+    0.8,
+    0.62,
+    0.25
+   ],
+   "ntri": 1136
+  },
+  {
+   "body": "rear",
+   "file": "rear_12.stl",
+   "rgb": [
+    0.05,
+    0.35,
+    0.15
+   ],
+   "ntri": 764
+  },
+  {
+   "body": "rear",
+   "file": "rear_13.stl",
+   "rgb": [
+    0.12,
+    0.12,
+    0.13
+   ],
+   "ntri": 5536
+  },
+  {
+   "body": "rear",
+   "file": "rear_14.stl",
+   "rgb": [
+    0.15,
+    0.55,
+    0.25
+   ],
+   "ntri": 12
+  },
+  {
+   "body": "rear",
+   "file": "rear_15.stl",
+   "rgb": [
+    0.16,
+    0.33,
+    0.62
+   ],
+   "ntri": 11008
+  },
+  {
+   "body": "rear",
+   "file": "rear_16.stl",
+   "rgb": [
+    0.45,
+    0.48,
+    0.52
+   ],
+   "ntri": 6128
+  },
+  {
+   "body": "rear",
+   "file": "rear_17.stl",
+   "rgb": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "ntri": 59904
+  },
+  {
+   "body": "rear",
+   "file": "rear_18.stl",
+   "rgb": [
+    0.78,
+    0.8,
+    0.83
+   ],
+   "ntri": 16268
+  },
+  {
+   "body": "rear",
+   "file": "rear_19.stl",
+   "rgb": [
+    0.8,
+    0.15,
+    0.12
+   ],
+   "ntri": 532
+  },
+  {
+   "body": "rear",
+   "file": "rear_20.stl",
+   "rgb": [
+    0.8,
+    0.62,
+    0.25
+   ],
+   "ntri": 1136
+  },
+  {
+   "body": "rear",
+   "file": "rear_21.stl",
+   "rgb": [
+    0.92,
+    0.62,
+    0.15
+   ],
+   "ntri": 24
+  },
+  {
+   "body": "rear",
+   "file": "rear_22.stl",
+   "rgb": [
+    0.92,
+    0.92,
+    0.92
+   ],
+   "ntri": 12
+  },
+  {
+   "body": "rear",
+   "file": "rear_23.stl",
+   "rgb": [
+    0.95,
+    0.75,
+    0.1
+   ],
+   "ntri": 5448
+  },
+  {
+   "body": "sleeve",
+   "file": "sleeve_24.stl",
+   "rgb": [
+    0.12,
+    0.12,
+    0.13
+   ],
+   "ntri": 412
+  },
+  {
+   "body": "sleeve",
+   "file": "sleeve_25.stl",
+   "rgb": [
+    0.45,
+    0.48,
+    0.52
+   ],
+   "ntri": 612
+  },
+  {
+   "body": "sleeve",
+   "file": "sleeve_26.stl",
+   "rgb": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "ntri": 208
+  },
+  {
+   "body": "sleeve",
+   "file": "sleeve_27.stl",
+   "rgb": [
+    0.95,
+    0.75,
+    0.1
+   ],
+   "ntri": 404
+  },
+  {
+   "body": "tele",
+   "file": "tele_28.stl",
+   "rgb": [
+    0.12,
+    0.12,
+    0.13
+   ],
+   "ntri": 1166
+  },
+  {
+   "body": "tele",
+   "file": "tele_29.stl",
+   "rgb": [
+    0.45,
+    0.48,
+    0.52
+   ],
+   "ntri": 732
+  },
+  {
+   "body": "tele",
+   "file": "tele_30.stl",
+   "rgb": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "ntri": 5720
+  },
+  {
+   "body": "tele",
+   "file": "tele_31.stl",
+   "rgb": [
+    0.9,
+    0.45,
+    0.12
+   ],
+   "ntri": 1168
+  },
+  {
+   "body": "tele",
+   "file": "tele_32.stl",
+   "rgb": [
+    0.92,
+    0.92,
+    0.92
+   ],
+   "ntri": 360
+  },
+  {
+   "body": "tool_fix",
+   "file": "tool_fix_33.stl",
+   "rgb": [
+    0.12,
+    0.12,
+    0.13
+   ],
+   "ntri": 8788
+  },
+  {
+   "body": "tool_fix",
+   "file": "tool_fix_34.stl",
+   "rgb": [
+    0.45,
+    0.48,
+    0.52
+   ],
+   "ntri": 5380
+  },
+  {
+   "body": "tool_fix",
+   "file": "tool_fix_35.stl",
+   "rgb": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "ntri": 24756
+  },
+  {
+   "body": "tool_fix",
+   "file": "tool_fix_36.stl",
+   "rgb": [
+    0.78,
+    0.8,
+    0.83
+   ],
+   "ntri": 528
+  },
+  {
+   "body": "tool_fix",
+   "file": "tool_fix_37.stl",
+   "rgb": [
+    0.9,
+    0.45,
+    0.12
+   ],
+   "ntri": 3888
+  },
+  {
+   "body": "tool_fix",
+   "file": "tool_fix_38.stl",
+   "rgb": [
+    0.92,
+    0.92,
+    0.92
+   ],
+   "ntri": 360
+  },
+  {
+   "body": "tool_fix",
+   "file": "tool_fix_39.stl",
+   "rgb": [
+    0.95,
+    0.75,
+    0.1
+   ],
+   "ntri": 2688
+  },
+  {
+   "body": "tool_mov",
+   "file": "tool_mov_40.stl",
+   "rgb": [
+    0.12,
+    0.12,
+    0.13
+   ],
+   "ntri": 520
+  },
+  {
+   "body": "tool_mov",
+   "file": "tool_mov_41.stl",
+   "rgb": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "ntri": 2764
+  },
+  {
+   "body": "tool_mov",
+   "file": "tool_mov_42.stl",
+   "rgb": [
+    0.78,
+    0.8,
+    0.83
+   ],
+   "ntri": 528
+  },
+  {
+   "body": "w_fl",
+   "file": "w_fl_43.stl",
+   "rgb": [
+    0.35,
+    0.37,
+    0.4
+   ],
+   "ntri": 2600
+  },
+  {
+   "body": "w_fl",
+   "file": "w_fl_44.stl",
+   "rgb": [
+    0.45,
+    0.48,
+    0.52
+   ],
+   "ntri": 2240
+  },
+  {
+   "body": "w_fl",
+   "file": "w_fl_45.stl",
+   "rgb": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "ntri": 8522
+  },
+  {
+   "body": "w_fl",
+   "file": "w_fl_46.stl",
+   "rgb": [
+    0.7,
+    0.7,
+    0.72
+   ],
+   "ntri": 842
+  },
+  {
+   "body": "w_fr",
+   "file": "w_fr_47.stl",
+   "rgb": [
+    0.35,
+    0.37,
+    0.4
+   ],
+   "ntri": 2600
+  },
+  {
+   "body": "w_fr",
+   "file": "w_fr_48.stl",
+   "rgb": [
+    0.45,
+    0.48,
+    0.52
+   ],
+   "ntri": 2240
+  },
+  {
+   "body": "w_fr",
+   "file": "w_fr_49.stl",
+   "rgb": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "ntri": 8522
+  },
+  {
+   "body": "w_fr",
+   "file": "w_fr_50.stl",
+   "rgb": [
+    0.7,
+    0.7,
+    0.72
+   ],
+   "ntri": 842
+  },
+  {
+   "body": "w_rl",
+   "file": "w_rl_51.stl",
+   "rgb": [
+    0.35,
+    0.37,
+    0.4
+   ],
+   "ntri": 2600
+  },
+  {
+   "body": "w_rl",
+   "file": "w_rl_52.stl",
+   "rgb": [
+    0.45,
+    0.48,
+    0.52
+   ],
+   "ntri": 2240
+  },
+  {
+   "body": "w_rl",
+   "file": "w_rl_53.stl",
+   "rgb": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "ntri": 8522
+  },
+  {
+   "body": "w_rl",
+   "file": "w_rl_54.stl",
+   "rgb": [
+    0.7,
+    0.7,
+    0.72
+   ],
+   "ntri": 842
+  },
+  {
+   "body": "w_rr",
+   "file": "w_rr_55.stl",
+   "rgb": [
+    0.35,
+    0.37,
+    0.4
+   ],
+   "ntri": 2600
+  },
+  {
+   "body": "w_rr",
+   "file": "w_rr_56.stl",
+   "rgb": [
+    0.45,
+    0.48,
+    0.52
+   ],
+   "ntri": 2240
+  },
+  {
+   "body": "w_rr",
+   "file": "w_rr_57.stl",
+   "rgb": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "ntri": 8522
+  },
+  {
+   "body": "w_rr",
+   "file": "w_rr_58.stl",
+   "rgb": [
+    0.7,
+    0.7,
+    0.72
+   ],
+   "ntri": 842
+  }
+ ],
+ "nozzle_tips": [
+  [
+   -1.0314999998919665,
+   -0.04999999999999988,
+   0.2
+  ],
+  [
+   -1.0314999998919665,
+   0.02000000000000013,
+   0.2
+  ]
+ ],
+ "head": [
+  0.56,
+  0.0,
+  0.0
+ ],
+ "origin": {
+  "rear": [
+   0,
+   0,
+   0
+  ],
+  "tool_fix": [
+   0,
+   0,
+   0
+  ],
+  "front": [
+   0,
+   0,
+   0.08
+  ],
+  "w_rr": [
+   0.212,
+   -0.15,
+   0.06
+  ],
+  "w_rl": [
+   -0.212,
+   -0.15,
+   0.06
+  ],
+  "w_fr": [
+   0.212,
+   0.15,
+   0.06
+  ],
+  "w_fl": [
+   -0.212,
+   0.15,
+   0.06
+  ],
+  "tool_mov": [
+   -0.345,
+   0.0,
+   0.0
+  ],
+  "tele": [
+   -0.345,
+   0.0,
+   0.0
+  ],
+  "bhead": [
+   -1.035,
+   0.0,
+   0.402
+  ],
+  "sleeve": [
+   -1.035,
+   0.0,
+   0.402
+  ]
+ },
+ "count": {
+  "rear": 172,
+  "tool_fix": 84,
+  "front": 93,
+  "w_rr": 25,
+  "w_rl": 25,
+  "w_fr": 25,
+  "w_fl": 25,
+  "tool_mov": 8,
+  "tele": 18,
+  "bhead": 16,
+  "sleeve": 5
+ }
+}

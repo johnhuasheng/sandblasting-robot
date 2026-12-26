@@ -1,0 +1,74 @@
+== 标准件 ==
+== 自制件 / 外购件 ==
+  零件 PSR-101 底板  质量 1.437 kg
+  零件 PSR-102 侧板  质量 1.123 kg
+  零件 PSR-103 端板  质量 0.785 kg
+  零件 PSR-104 中横板  质量 0.833 kg
+  零件 PSR-105 中央铰轴  质量 0.071 kg
+  零件 PSR-106 铰轴隔套  质量 0.004 kg
+  零件 PSR-107 前盖板  质量 0.628 kg
+  零件 PSR-108 后盖板  质量 0.342 kg
+  零件 PSR-109 限位吊点板  质量 0.236 kg
+  零件 PSR-110 限位垫块  质量 0.008 kg
+  零件 PSR-111 PU缓冲块  质量 0.002 kg
+  零件 PSR-208 刮砂刷架  质量 0.045 kg
+  零件 PSR-209 刮砂毛刷  质量 0.022 kg
+  零件 PSR-210 霍尔传感器座  质量 0.006 kg
+  零件 PSR-211 霍尔传感器板  质量 0.001 kg
+  零件 PSR-605 接近开关支架  质量 0.024 kg
+  零件 PSR-606 接近开关LJ18A3  质量 0.035 kg
+  零件 PSR-201 极靴盘  质量 0.855 kg
+  !! 材料未设置成功: #N52 钕铁硼 (PSR-202)
+  零件 PSR-202 钕铁硼磁环  质量 0.985 kg
+  零件 PSR-203 隔磁轮毂  质量 0.045 kg
+  零件 PSR-204 轮轴  质量 0.231 kg
+  零件 PSR-205 轴承压盖  质量 0.022 kg
+  零件 PSR-206 轴端压板-内  质量 0.010 kg
+  零件 PSR-207 轴端挡板-外  质量 0.025 kg
+  零件 PSR-302 NMRV030减速机  质量 1.195 kg
+  零件 PSR-301 80ZYT有刷电机  质量 1.752 kg
+  零件 PSR-303 减速机连接垫板  质量 0.188 kg
+== 装配 ==
+  装配 PSR-200 磁轮组
+  装配 PSR-300R 驱动单元-右
+  装配 PSR-300L 驱动单元-左
+  装配 PSR-100A 车架单元
+  装配 PSR-110 半车总成
+  装配 PSR-120 底盘总成
+干涉检查（底盘总成）:
+  干涉对数 = 0
+  底盘总成 质量 38.56 kg，重心 (0,1,73) mm
+== 喷头模块零件 ==
+  零件 GBT119.1 8x20  质量 0.008 kg
+  零件 JBT7271.3 M6x25  质量 0.008 kg
+  零件 PSR-401 工具安装座  质量 0.934 kg
+  零件 PSR-402 快换盘-母  质量 0.274 kg
+  零件 PSR-403 快换盘-公  质量 0.276 kg
+  零件 PSR-404 同步带模组型材  质量 3.086 kg
+  零件 PSR-405 模组端座-内端  质量 0.143 kg
+  零件 PSR-406 模组端座-外端(驱动)  质量 0.146 kg
+  零件 PSR-407 模组滑块  质量 0.196 kg
+  零件 PSR-408 GP42行星有刷电机  质量 0.421 kg
+  零件 PSR-409 Z轴连接板  质量 0.411 kg
+  零件 PSR-410 Z轴丝杆模组  质量 1.077 kg
+  零件 PSR-411 JGB37有刷电机  质量 0.212 kg
+  零件 PSR-412 Z轴滑块  质量 0.270 kg
+  零件 PSR-413 A轴电机座  质量 0.304 kg
+  零件 PSR-414 5840蜗轮蜗杆电机  质量 0.316 kg
+  零件 PSR-415 A轴摆臂  质量 0.161 kg
+  零件 PSR-416 喷嘴夹座  质量 0.235 kg
+  零件 PSR-417 碳化硼文丘里喷嘴  质量 0.205 kg
+  零件 PSR-418 喷嘴座管接头  质量 0.290 kg
+  零件 PSR-419 HG-C1200激光测距  质量 0.037 kg
+  零件 PSR-420 检测相机支架  质量 0.087 kg
+  零件 PSR-421 海康MV-CS050相机  质量 0.101 kg
+  零件 PSR-422 环形LED光源  质量 0.072 kg
+  零件 PSR-423 气刀吹嘴  质量 0.039 kg
+  零件 PSR-424 气刀管夹  质量 0.007 kg
+错误: 远程过程调用失败。 (异常来自 HRESULT:0x800706BE)
+   在 SolidWorks.Interop.sldworks.ISldWorks.OpenDoc6(String FileName, Int32 Type, Int32 Options, String Configuration, Int32& Errors, Int32& Warnings)
+   在 Asm.Place(String file, Double x, Double y, Double z, Double[] ax, Double[] ay, Double[] az, Boolean fix)
+   在 Asm.Add(String file, Double x, Double y, Double z, Double rx, Double ry, Double rz, Boolean fix)
+   在 BuildMain.BuildTool()
+   在 BuildMain.Main(String[] args)
+exit 1

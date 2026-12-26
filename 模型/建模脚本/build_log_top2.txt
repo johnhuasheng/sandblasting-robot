@@ -1,0 +1,24 @@
+== 总装 ==
+  沿用已有零件 PSR-602 雷达支架
+  沿用已有零件 PSR-601 Livox Mid-360激光雷达
+  沿用已有零件 PSR-604 深度相机支架
+  沿用已有零件 PSR-603 RealSense D435i深度相机
+  装配 PSR-000 喷砂机器人总装
+干涉检查（总装）:
+    干涉 0.00 cm3: PSR-440_旋转喷头模块-1/PSR-402_快换盘-母-1 | PSR-440_旋转喷头模块-1/GBT70.3_M6x20-3 | 
+    干涉 0.00 cm3: PSR-440_旋转喷头模块-1/PSR-402_快换盘-母-1 | PSR-440_旋转喷头模块-1/GBT70.3_M6x20-1 | 
+    干涉 0.00 cm3: PSR-440_旋转喷头模块-1/PSR-402_快换盘-母-1 | PSR-440_旋转喷头模块-1/GBT70.3_M6x20-2 | 
+    干涉 0.00 cm3: PSR-440_旋转喷头模块-1/PSR-402_快换盘-母-1 | PSR-440_旋转喷头模块-1/GBT70.3_M6x20-4 | 
+    干涉 0.00 cm3: PSR-440_旋转喷头模块-1/PSR-457_吊装支柱-6 | PSR-440_旋转喷头模块-1/PSR-456_同步带HTD5M-1 | 
+    干涉 0.00 cm3: PSR-440_旋转喷头模块-1/PSR-457_吊装支柱-7 | PSR-440_旋转喷头模块-1/PSR-456_同步带HTD5M-1 | 
+    干涉 0.00 cm3: PSR-500_电控箱-1/PSR-501_电控箱体-1 | PSR-500_电控箱-1/GBT70.3_M5x10-4 | 
+    干涉 0.00 cm3: PSR-500_电控箱-1/PSR-501_电控箱体-1 | PSR-500_电控箱-1/GBT70.3_M5x10-2 | 
+    干涉 0.00 cm3: PSR-500_电控箱-1/PSR-501_电控箱体-1 | PSR-500_电控箱-1/GBT70.3_M5x10-1 | 
+    干涉 0.00 cm3: PSR-500_电控箱-1/PSR-501_电控箱体-1 | PSR-500_电控箱-1/GBT70.3_M5x10-3 | 
+  干涉对数 = 10
+  总装 质量 58.77 kg，重心 (111,-14,138) mm
+错误: 远程过程调用失败。 (异常来自 HRESULT:0x800706BE)
+   在 SolidWorks.Interop.sldworks.ModelDocExtensionClass.SaveAs(String Name, Int32 Version, Int32 Options, Object ExportData, Int32& Errors, Int32& Warnings)
+   在 Asm.Save(String sub, String note)
+   在 BuildMain.BuildTop()
+   在 BuildMain.Main(String[] args)
